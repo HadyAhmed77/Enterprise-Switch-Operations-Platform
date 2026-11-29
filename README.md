@@ -1,7 +1,7 @@
 # Enterprise Switch Operations Platform
 ## Platform Preview
 
-<img src="./Simulate image 3" width="1200">
+<img src="./Simulate image 3.png" width="1200">
 
 ## Overview
 
